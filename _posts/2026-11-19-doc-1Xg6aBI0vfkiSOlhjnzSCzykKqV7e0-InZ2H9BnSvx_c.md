@@ -107,7 +107,7 @@ date: 2026-11-19
 
 資金繰りを整理したら、必要な売上と利益の関係も確認しましょう。
 
-- [飲食店の損益分岐点の計算方法｜赤字にならない売上と必要客数]({{ '/articles/doc-1XQiyA-mOjoV6YdDSvjth3svQmgvm2XayfpkwZWDrqAw/' | relative_url }})
+- [飲食店の損益分岐点はいくら？赤字にならない売上と必要客数]({{ '/articles/doc-1XQiyA-mOjoV6YdDSvjth3svQmgvm2XayfpkwZWDrqAw/' | relative_url }})
 
 ## よくある質問
 
