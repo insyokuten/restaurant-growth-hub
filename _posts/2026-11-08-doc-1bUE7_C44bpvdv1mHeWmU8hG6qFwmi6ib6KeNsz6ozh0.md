@@ -97,4 +97,4 @@ FLコストは食材原価と人件費の合計です。毎月のFL比率を計�
 - [中小企業基盤整備機構「飲食店のコスト管理」（支援者向け資料）](https://www.smrj.go.jp/supporter/tool/guidebook/fbrion0000004agy-att/a19vbo000000dm3f.pdf)
 - [Airレジ マガジン「飲食店のFLコスト・FL比率とは？」（2025年9月9日更新）](https://airregi.jp/magazine/guide/2259/)
 ## あわせて読みたい
-- [食品ロス削減の具体的な手順を見る]({{ '/articles/2026-11-09-doc-1mWpNuiyYIR__pdjFomeu-9H3z7GHnZ9E5cphHMho28A/' | relative_url }})
+- [食品ロス削減の具体的な手順を見る]({{ '/articles/doc-1mWpNuiyYIR__pdjFomeu-9H3z7GHnZ9E5cphHMho28A/' | relative_url }})
