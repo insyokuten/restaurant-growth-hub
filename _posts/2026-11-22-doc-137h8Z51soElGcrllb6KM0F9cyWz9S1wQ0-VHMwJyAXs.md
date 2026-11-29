@@ -51,7 +51,7 @@ date: 2026-11-22
 
 固定費90万円、変動費率40％、目標利益18万円の場合、必要売上は（90万円＋18万円）÷0.60＝180万円です。
 
-詳しい計算方法は、[飲食店の損益分岐点の計算方法｜赤字にならない売上と必要客数](https://insyokuten.github.io/restaurant-growth-hub/articles/doc-1XQiyA-mOjoV6YdDSvjth3svQmgvm2XayfpkwZWDrqAw/)で解説しています。
+詳しい計算方法は、[飲食店の損益分岐点はいくら？赤字にならない売上と必要客数](https://insyokuten.github.io/restaurant-growth-hub/articles/doc-1XQiyA-mOjoV6YdDSvjth3svQmgvm2XayfpkwZWDrqAw/)で解説しています。
 
 ## 営業計画を作る5つの手順
 
