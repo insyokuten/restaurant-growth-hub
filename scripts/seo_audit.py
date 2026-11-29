@@ -28,7 +28,7 @@ def fail(url,msg): errors.append(url+" — "+msg)
 status,_,xml=get(BASE+"/sitemap.xml")
 if status!=200: sys.exit("Sitemap unavailable: "+xml[:200])
 root=ET.fromstring(xml)
-urls=[e.text for e in root.iter() if e.tag.endswith("}loc") and e.text and e.text.startswith(BASE+"/articles/")]
+urls=[e.text for e in root.iter() if e.tag.endswith("}loc") and e.text and e.text.startswith(BASE+"/articles/") and e.text.rstrip("/") != BASE+"/articles"]
 if not urls: sys.exit("No article URLs found")
 for url in urls:
  status,final,html=get(url)
