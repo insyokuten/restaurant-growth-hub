@@ -76,4 +76,4 @@ tags: [客単価, 売上改善, メニュー改善]
 *※本記事の数値は計算例です。公的統計や店舗実績を示すものではありません。*
 
 ## あわせて読みたい
-- [FLコストを計算して利益への影響も確認する]({{ '/articles/2026-11-08-doc-1bUE7_C44bpvdv1mHeWmU8hG6qFwmi6ib6KeNsz6ozh0/' | relative_url }})
+- [FLコストを計算して利益への影響も確認する]({{ '/articles/doc-1bUE7_C44bpvdv1mHeWmU8hG6qFwmi6ib6KeNsz6ozh0/' | relative_url }})
