@@ -78,4 +78,4 @@ Googleマップに口コミが付いたとき、何をどこまで返信すれ�
 ※返信文は説明用に作成した例文であり、実際の店舗の実績ではありません。
 
 ## あわせて読みたい
-- [雨の日の集客対策も確認する]({{ '/articles/2026-11-07-doc-1B_W3XCWhDxkxKOKo0QxfnTGPHOUBznfJJD84OcusrT8/' | relative_url }})
+- [雨の日の集客対策も確認する]({{ '/articles/doc-1B_W3XCWhDxkxKOKo0QxfnTGPHOUBznfJJD84OcusrT8/' | relative_url }})
