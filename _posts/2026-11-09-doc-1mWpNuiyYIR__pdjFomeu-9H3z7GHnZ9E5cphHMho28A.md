@@ -100,4 +100,4 @@ tags: [食品ロス, 原価管理, 利益改善]
 
 ※本記事の記録例・計算例は説明用の仮定であり、実際の店舗の成果ではありません。
 ## あわせて読みたい
-- [FLコストの計算方法を確認する]({{ '/articles/2026-11-08-doc-1bUE7_C44bpvdv1mHeWmU8hG6qFwmi6ib6KeNsz6ozh0/' | relative_url }})
+- [FLコストの計算方法を確認する]({{ '/articles/doc-1bUE7_C44bpvdv1mHeWmU8hG6qFwmi6ib6KeNsz6ozh0/' | relative_url }})
