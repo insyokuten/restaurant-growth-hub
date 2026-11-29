@@ -113,7 +113,7 @@ date: 2026-11-18
 
 席回転率とあわせて、売上目標や必要客数も確認してみましょう。
 
-- [飲食店の損益分岐点の計算方法｜赤字にならない売上と必要客数]({{ '/articles/doc-1XQiyA-mOjoV6YdDSvjth3svQmgvm2XayfpkwZWDrqAw/' | relative_url }})
+- [飲食店の損益分岐点はいくら？赤字にならない売上と必要客数]({{ '/articles/doc-1XQiyA-mOjoV6YdDSvjth3svQmgvm2XayfpkwZWDrqAw/' | relative_url }})
 
 ## まとめ
 
