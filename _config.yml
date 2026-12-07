@@ -12,6 +12,7 @@ plugins:
   - jekyll-sitemap
 exclude:
   - README.md
+  - SEO_EDITORIAL_GUIDELINES.md
   - Gemfile
   - Gemfile.lock
   - vendor
