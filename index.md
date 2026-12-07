@@ -19,10 +19,10 @@ description: 飲食店経営の右腕は、個人・小規模飲食店の売上�
   <p class="eyebrow">YOUR CHALLENGES</p>
   <h2 id="home-problems">こんなお悩みはありませんか？</h2>
   <div class="home-problem-grid">
-    <div class="home-problem">売上が伸び悩んでいる</div>
-    <div class="home-problem">原価や利益を改善したい</div>
-    <div class="home-problem">新規のお客様を増やしたい</div>
-    <div class="home-problem">リピーターを増やしたい</div>
+    <div class="home-problem">売上が伸び悩んでいる<br><a class="home-text-link" href="{{ '/articles/average-spend-100-yen/' | relative_url }}">客単価を100円上げる具体策 →</a></div>
+    <div class="home-problem">原価や利益を改善したい<br><a class="home-text-link" href="{{ '/articles/doc-1BT1pIo-vO0oN2xf9ufd1jOpmDdg1nA-Hi6EKkzGYAlY/' | relative_url }}">メニュー別の粗利益を見直す方法 →</a></div>
+    <div class="home-problem">新規のお客様を増やしたい<br><a class="home-text-link" href="{{ '/articles/doc-1B_W3XCWhDxkxKOKo0QxfnTGPHOUBznfJJD84OcusrT8/' | relative_url }}">雨の日に試したい7つの集客策 →</a></div>
+    <div class="home-problem">リピーターを増やしたい<br><a class="home-text-link" href="{{ '/articles/doc-1aOpg6BpBdjhfhbhACaGR03PVndwqMYmkSgf5mJB-MYY/' | relative_url }}">リピート率の測り方と活かし方 →</a></div>
   </div>
   <p class="home-section-note">経営課題を整理し、数字と具体策の両面から改善のヒントを探せます。</p>
 </section>
