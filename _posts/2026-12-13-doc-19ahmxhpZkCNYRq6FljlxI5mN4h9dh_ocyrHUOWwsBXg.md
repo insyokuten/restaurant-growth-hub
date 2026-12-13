@@ -85,6 +85,8 @@ date: 2026-12-13
 
 曜日による客数の違いは、[曜日別売上分析で改善策を見つける方法](/restaurant-growth-hub/articles/doc-1rClmn3yFP8vGTpGqIjEberwJzJm7EeE18lAVKTk3JrA/)を参考に確認してください。
 
+注文数の変化を売上の目安に置き換えるときは、[客単価を100円上げる場合の売上の計算例]({{ '/articles/average-spend-100-yen/' | relative_url }})も参考にしてください。
+
 ## 営業前のチェックリスト
 
 - □ おすすめ商品の価格と量を把握している
