@@ -15,7 +15,7 @@ permalink: /privacy/
 <div class="info-panel"><h2>4. 第三者提供・業務委託</h2><p>法令上認められる場合等を除き、本人の同意なく個人情報を第三者に提供しません。サービス運営に必要な範囲で外部サービス提供事業者・委託先に情報を取り扱わせる場合は、適切な管理・監督に努めます。</p></div>
 <div class="info-panel"><h2>5. 安全管理と保存期間</h2><p>不正アクセス、漏えい、紛失等を防止するため必要かつ適切な安全管理措置を講じます。情報は利用目的の達成または法令上必要な期間保存し、不要となった情報は適切に削除または匿名化等を行います。</p></div>
 <div class="info-panel"><h2>6. 開示・訂正・削除等</h2><p>ご本人からの個人情報の開示、訂正、削除、利用停止等の請求には、本人確認のうえ法令に従って対応します。法令上保存が必要な情報などは削除できない場合があります。</p></div>
-<div class="info-panel"><h2>7. Cookie等</h2><p>Webサイトでは利便性向上や利用状況の把握等のためCookie等を利用する場合があります。外部サイトでは各事業者のポリシーをご確認ください。</p></div>
+<div class="info-panel"><h2>7. Cookie等</h2><p>Webサイトでは利便性向上や利用状況の把握等のためCookie等を利用する場合があります。外部サイトでは各事業者のポリシーをご確認ください。</p><p id="blog-analytics">公開ブログ（トップ・記事・無料ツール）では、許可した方に限り、サイト改善のために Google アナリティクス 4 を利用します。Cookie等を使い、閲覧したページや公式LINEへのリンクを押したことを測定し、Googleへ送信します。フォーム・診断・計算ツールに入力した内容、メールアドレスやLINEのユーザーID、会員アプリや決済の情報はこの計測に送りません。広告のための機能や連携は利用しません。設定は下のボタンでいつでも変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener noreferrer">Googleによるデータの使用について</a></p><button id="blog-analytics-settings" type="button">アクセス解析の設定</button></div>
 <div class="info-panel"><h2>8. お問い合わせ・改定</h2><p>運営：飲食店経営の右腕（個人運営）<br>お問い合わせ：<a href="mailto:create.to.market@gmail.com">create.to.market@gmail.com</a> または <a href="{{ site.line_url | escape }}">公式LINE</a></p><p>法令・サービス内容の変更等に応じて本ポリシーを改定することがあります。</p></div>
 <p class="info-note">本ページは既存の運営規定を基にWebサイト向けに整理したものです。実際の決済・データ処理・国外移転等の運用に応じて見直す場合があります。</p>
 </section>
