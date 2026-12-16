@@ -1,0 +1,14 @@
+---
+layout: null
+permalink: /sitemap.txt
+sitemap: false
+---
+{%- assign urls = site.pages | concat: site.posts -%}
+{%- for entry in urls -%}
+  {%- unless entry.sitemap == false -%}
+      {%- assign suffix = entry.url | slice: -1, 1 -%}
+      {%- if suffix == '/' -%}
+{{ entry.url | absolute_url }}
+{% endif -%}
+  {%- endunless -%}
+{%- endfor -%}

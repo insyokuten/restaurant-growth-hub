@@ -6,7 +6,7 @@
 <link rel="shortcut icon" href="{{ '/assets/brand-logo-home-v3.svg' | relative_url }}">
 <link rel="manifest" href="{{ '/site.webmanifest?v=3' | relative_url }}">
 <meta name="theme-color" content="#1B2A4A">
-<meta name="apple-mobile-web-app-title" content="飲食店の右腕">
+<meta name="apple-mobile-web-app-title" content="{{ site.title | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ '/sitemap.xml' | absolute_url }}">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">

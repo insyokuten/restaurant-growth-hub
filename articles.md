@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 記事一覧
-description: 飲食店の売上改善、利益向上、集客に役立つ記事一覧。
+description: 飲食店経営の右腕の公式ブログ記事一覧。小さな飲食店で試せる、客単価アップ・利益改善・新規集客・リピート対策をご紹介します。
 permalink: /articles/
 ---
 <section class="section"><p class="eyebrow">ARTICLES</p><h1>経営改善の記事一覧</h1><p>今日から試せる、飲食店経営のヒントをお届けします。</p>
