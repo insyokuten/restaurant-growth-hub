@@ -7,6 +7,7 @@ permalink: /articles/
 <section class="section"><p class="eyebrow">ARTICLES</p><h1>経営改善の記事一覧</h1><p>今日から試せる、飲食店経営のヒントをお届けします。</p>
 <nav class="related-articles" aria-label="悩み別のおすすめ記事">
   <h2>悩みから記事を探す</h2>
+  <p>先に数字を確かめたい方は、<a href="{{ '/tools/average-check/' | relative_url }}">客単価が100円上がった場合の売上を試算する</a>、または<a href="{{ '/tools/sales-target/' | relative_url }}">売上目標に必要な来店数を計算する</a>をご利用ください。</p>
   <ul>
     <li><a href="{{ '/articles/average-spend-100-yen/' | relative_url }}">売上を伸ばす：客単価を100円上げる具体策</a></li>
     <li><a href="{{ '/articles/doc-1BT1pIo-vO0oN2xf9ufd1jOpmDdg1nA-Hi6EKkzGYAlY/' | relative_url }}">利益を残す：メニューごとの粗利益を見直す</a></li>
