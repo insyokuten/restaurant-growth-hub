@@ -21,6 +21,17 @@
 {% else %}
 <meta name="twitter:card" content="summary">
 {% endif %}
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "@id": {{ '/' | absolute_url | append: '#website' | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ '/' | absolute_url | jsonify }}, "inLanguage": "ja", "publisher": {"@id": {{ '/' | absolute_url | append: '#organization' | jsonify }}}},
+    {"@type": "Organization", "@id": {{ '/' | absolute_url | append: '#organization' | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ '/' | absolute_url | jsonify }}, "logo": {{ '/assets/brand-logo-home-v3.svg' | absolute_url | jsonify }}}
+  ]
+}
+</script>
+{% endif %}
 {% if page.layout == 'post' %}
 <script type="application/ld+json">
 {
