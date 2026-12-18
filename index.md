@@ -36,7 +36,7 @@ description: 飲食店経営の右腕は、個人・小規模飲食店の経営�
 </section>
 <section class="section home-section" aria-labelledby="home-about">
   <h2 id="home-about">飲食店経営の右腕とは</h2>
-  <p>実際に飲食店を運営する事業者が、個人・小規模飲食店の経営者に向けて提供する経営支援サービスです。経営の現場とデータ分析の視点から、売上・利益・集客の改善を実践的な記事、無料計算ツール、AI経営相談で支援します。</p>
+  <p>個人経営の飲食店やバー向けの経営改善サービスです。例えば、値上げせずに客単価を上げたいとき、今あるメニューから追加でおすすめする一品を考える。そんな、次の営業から試せる改善策を、記事・無料計算ツール・経営改善アプリで見つけられます。</p>
   <p><a class="home-text-link" href="{{ '/about/' | relative_url }}">飲食店経営の右腕の運営情報を見る →</a></p>
 </section>
 <section class="section home-section" aria-labelledby="home-latest">
