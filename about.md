@@ -26,6 +26,11 @@ permalink: /about/
     <p><a href="{{ '/articles/' | relative_url }}">記事一覧を見る</a> ／ <a href="{{ '/tools/' | relative_url }}">無料ツールを見る</a></p>
   </div>
   <div class="info-panel">
+    <h2>公式YouTube</h2>
+    <p>小さなバーで試せる、もう一杯・もう一品につながる工夫を短い動画で紹介します。</p>
+    <p><a href="https://www.youtube.com/@insyokuten_no_migiude">飲食店経営の右腕の公式YouTubeを見る</a></p>
+  </div>
+  <div class="info-panel">
     <h2>情報の取り扱いについて</h2>
     <p>記事やシミュレーションは一般的な情報提供を目的としています。店舗ごとの成果を保証するものではありません。実際の経営判断には、各店舗の状況をご確認ください。</p>
     <p>個人情報の取り扱いについては<a href="{{ '/privacy/' | relative_url }}">プライバシーポリシー</a>をご確認ください。</p>
