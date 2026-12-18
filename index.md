@@ -34,6 +34,11 @@ description: 飲食店経営の右腕は、個人・小規模飲食店の経営�
     <a class="card" href="{{ '/tools/' | relative_url }}"><span>02 / TOOLS</span><h3>無料シミュレーター</h3><p>売上や利益がどう変わるかを数字で確認し、改善策の検討に役立てられます。</p><strong class="home-card-link">無料ツールを見る →</strong></a>
   </div>
 </section>
+<section class="section home-section" aria-labelledby="home-about">
+  <h2 id="home-about">飲食店経営の右腕とは</h2>
+  <p>実際に飲食店を運営する事業者が、個人・小規模飲食店の経営者に向けて提供する経営支援サービスです。経営の現場とデータ分析の視点から、売上・利益・集客の改善を実践的な記事、無料計算ツール、AI経営相談で支援します。</p>
+  <p><a class="home-text-link" href="{{ '/about/' | relative_url }}">飲食店経営の右腕の運営情報を見る →</a></p>
+</section>
 <section class="section home-section" aria-labelledby="home-latest">
   <div class="home-heading-row"><div><p class="eyebrow">LATEST ARTICLES</p><h2 id="home-latest">新着記事</h2></div><a class="home-text-link" href="{{ '/articles/' | relative_url }}">記事一覧へ →</a></div>
   {% if site.posts.size > 0 %}
