@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 飲食店経営の右腕 公式ブログ｜小さな飲食店の経営改善
-description: 「飲食店経営の右腕」の公式ブログ。個人・小規模飲食店向けに、客単価・利益・集客を改善する具体策と無料の計算ツールを提供。お店に合った改善のヒントが分かる無料診断も公式LINEから利用できます。
+title: 飲食店経営の右腕｜小規模飲食店の売上・利益改善をAIで支援
+description: 飲食店経営の右腕は、個人・小規模飲食店の経営者向け経営支援サービスです。売上・利益・集客・原価管理の改善に役立つ記事、無料計算ツール、公式LINEのAI診断・経営相談を提供します。
 ---
 <section class="hero home-hero" aria-labelledby="home-title">
   <div class="home-hero-inner">
